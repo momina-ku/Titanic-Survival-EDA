@@ -10,5 +10,6 @@ Exploratory Data Analysis (EDA) on the Titanic passenger dataset using Python, P
 ### Key Observation
 - Female passengers had a significantly higher survival rate (**~74%**) compared to male passengers (**~19%**).
 
-![Survival Rate by Gender](Survival By Gender.png)
+![Survival Rate by Gender](Survival%20By%20Gender.png)
+
 
